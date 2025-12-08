@@ -1,89 +1,60 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Laura Oliveira
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
-
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
 
 
-## Currently
+Data Visualization Analyst | Business Analytics Student
 
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+<a href="mailto:oli20004@byui.edu">oli20004@byui.edu</a> |
+208-431-5392 |
+<a href="https://www.linkedin.com/laura.oliveira">linkedin.com/laura.oliveira</a>
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Sept 2021 – Dec 2025`  
+__Brigham Young University–Idaho__, Rexburg, ID  
+**Bachelor of Business Analytics**  
+- Certificate in Data Science  
+- Reed’s Dairy Full Ride Scholarship  
+- Women in Business Society  
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+## Experience
 
-- Sizar
+`Jan 2023 – Present`  
+__Data Visualization Analyst__, Brigham Young University–Idaho  
+- Developed and maintained interactive Power BI dashboards used by 5,000+ students, improving decision-making and increasing administrative efficiency by 25%.  
+- Utilized SQL to analyze data from 120 databases, strengthening reporting accuracy and improving operational efficiency by 12%.  
+- Automated workflows using RAPTOR software, boosting efficiency by 30%.  
+- Created 20+ DAX measures and optimized data models to enhance report performance and visualization clarity.
 
-`1667 - death`
-__Trinity College, Cambridge__
+`Apr 2022 – Jan 2024`  
+__Transfer Evaluation Lead Analyst__, Brigham Young University–Idaho  
+- Led a team of 14 analysts processing ~850 transcripts monthly with 96% accuracy.  
+- Collaborated with 10 academic departments to resolve credit discrepancies and improve operational processes.  
+- Managed 23+ weekly domestic and international support calls, increasing student satisfaction with the credit-transfer system by 6%.
 
-- Fellow
+`Mar 2020 – Jan 2022`  
+__Bilingual Program Coordinator__, Piedade School, Recife, Brazil  
+- Supervised 280 students and 12 CELTA-certified teachers in delivering the Cambridge ESL program.  
+- Improved family communication systems, increasing satisfaction by 25%.  
+- Updated 10 program modules, enhancing alignment with academic standards and student learning outcomes.
 
+## Projects
 
+`2020 – 2022`  
+__Student Consultant__  
+- Built RStudio and Tableau performance reports for Gibby Group, improving operational efficiency in the yogurt production division by 5%.  
+- Collected requirements with 5 stakeholders and produced 7 interactive visualizations, increasing user engagement by 30%.  
+- Identified 15 KPIs adopted across 4 departments to improve report accessibility and usage.
 
-## Awards
+## Key Skills
 
-`2012`
-President, *Royal Society*, London, UK
+**Data & BI Tools:**  
+SQL • Power BI • DAX • R • Python • Tableau • Excel • Machine Learning Algorithms  
 
-Associate, *French Academy of Science*, Paris, France
+**Soft Skills:**  
+Cross-functional Collaboration • Attention to Detail • Analytical Thinking • Problem Solving  
 
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+**Languages:**  
+Trilingual — English • Spanish (Fluent) • Portuguese (Fluent)
